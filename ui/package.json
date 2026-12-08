@@ -23,7 +23,7 @@
     "ci": "run-p lint fmt-check type-check test"
   },
   "dependencies": {
-    "@vueuse/components": "^15.0.0",
+    "@vueuse/components": "^15.1.0",
     "@vueuse/core": "^15.0.0",
     "bootstrap-icons": "^1.13.2",
     "codejar": "^4.3.0",
